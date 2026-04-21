@@ -1,0 +1,17 @@
+# Security
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generierte Dateien (Testing & Output)
+data/*
+!data/.gitkeep
+*.csv
+*.bpmn
+*.json
+
+# System files
+.DS_Store
